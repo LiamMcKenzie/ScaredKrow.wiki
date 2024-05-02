@@ -1,4 +1,4 @@
-# ScaredCrow character model specifications
+# ScaredKrow character model specifications
 
 ## Modular character model
 The character model will be divided into three modules:
