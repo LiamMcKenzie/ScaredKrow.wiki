@@ -8,7 +8,7 @@
 <img width="463" alt="Screenshot 2024-05-28 at 2 20 14 PM" src="https://github.com/LiamMcKenzie/ScaredKrow/assets/90590035/499efa16-2411-4620-95b0-91ea5d3105b7">
 
 
-3. Rename the parent and drag the tile with the model into the prefabs folder.
+3. Rename the parent object and drag the tile with the model into the prefabs folder.
 <img width="189" alt="Screenshot 2024-05-28 at 2 21 11 PM" src="https://github.com/LiamMcKenzie/ScaredKrow/assets/90590035/6797df31-437c-48fd-bee2-f3c796c17551">
 
 
